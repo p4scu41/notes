@@ -32,6 +32,8 @@ Be specific: cite code, explain impact, and propose a concrete fix.
 
 Structure your findings as a numbered list (not a table), prioritized by severity: Critical, Major, Minor. For every comment that references a specific class or method, include a link to the local file and line number so it's directly navigable in the code editor.
 
+Before reporting any Critical or Major finding, analyze it more deeply and confirm it is a real and valid concern.
+
 Verdict [Approve / Approve with nits / Request changes]
 
 Close the review with a numbered list of follow-up or clarification questions for the PR author.
